@@ -43,20 +43,45 @@ const client = new Client({
 // ==========================================
 let PRODUCTS = {
     "role1": {
-        name: "🌟 ยศ Admin",
-        roleId: "103007456545430836", // 👈 ใส่ ID ยศจริงของคุณตรงนี้ครั้งเดียวจบ
-        price: "50 วอเลท / 50 บาท"
+        name: "@ผู้พันไก่⭐⭐⭐⭐⭐",
+        roleId: "1535953453665484860", // 👈 ใส่ ID ยศจริงของคุณตรงนี้ครั้งเดียวจบ
+        price: "150 วอเลท / 150 บาท"
     },
     "role2": {
-        name: "🔥 ยศ VIP 7 วัน",
-        roleId: "103007456545430836", // 👈 ใส่ ID ยศจริงของคุณตรงนี้ครั้งเดียวจบ
-        price: "250 วอเลท / 250 บาท"
+        name: "@High of Through 5G",
+        roleId: "1535951229966884874", // 👈 ใส่ ID ยศจริงของคุณตรงนี้ครั้งเดียวจบ
+        price: "40 วอเลท / 40 บาท"
     },
     "role3": {
-        name: "👑 ยศ VIP ถาวร",
-        roleId: "103007456545430836", // 👈 ใส่ ID ยศจริงของคุณตรงนี้ครั้งเดียวจบ
-        price: "500 วอเลท / 500 บาท"
-    }
+        name: "@VIPP",
+        roleId: "1535556767172526090", // 👈 ใส่ ID ยศจริงของคุณตรงนี้ครั้งเดียวจบ
+        price: "20 วอเลท / 20 บาท"
+    }, 
+    "role4": {
+        name: "@𝗛𝗲𝗹𝗹𝗼 𝗞𝗶𝘁𝘁𝘆",
+        roleId: "1535547354097385512", // 👈 ใส่ ID ยศจริงของคุณตรงนี้ครั้งเดียวจบ
+        price: "5 วอเลท / 5 บาท"
+    },
+    "role5": {
+        name: "@𝗞𝘂𝗿𝗼𝗺𝗶",
+        roleId: "1535547494283481098", // 👈 ใส่ ID ยศจริงของคุณตรงนี้ครั้งเดียวจบ
+        price: "5 วอเลท / 5 บาท"
+    },
+    "role6": {
+        name: "@𝗠𝘆 𝗠𝗲𝗹𝗼𝗱𝘆",
+        roleId: "1535547435026219048", // 👈 ใส่ ID ยศจริงของคุณตรงนี้ครั้งเดียวจบ
+        price: "5 วอเลท / 5 บาท"
+    },
+    "role7": {
+        name: "@𝗖𝗶𝗻𝗻𝗮𝗺𝗼𝗿𝗼𝗹𝗹",
+        roleId: "1535547635333595169", // 👈 ใส่ ID ยศจริงของคุณตรงนี้ครั้งเดียวจบ
+        price: "5 วอเลท / 5 บาท"
+    },
+    "role8": {
+        name: "@𝗣𝗼𝗺𝗽𝗼𝗺𝗽𝘂𝗿𝗶𝗻",
+        roleId: "1535547690690023474", // 👈 ใส่ ID ยศจริงของคุณตรงนี้ครั้งเดียวจบ
+        price: "5 วอเลท / 5 บาท"
+    },
 };
 
 client.once('ready', async () => {
@@ -98,8 +123,8 @@ client.on('interactionCreate', async interaction => {
                 .setTitle('🛒 ร้านค้าซื้อยศอัตโนมัติ (Role Shop)')
                 .setDescription('ยินดีต้อนรับสู่ร้านค้าหลักของเซิร์ฟเวอร์!\n\n**📋 วิธีการซื้อสินค้า:**\n1. กดปุ่ม **"🎫 เปิดทิกเก็ตซื้อยศ"** ด้านล่าง\n2. เลือกยศที่ท่านต้องการซื้อจากเมนูในห้องทิกเก็ตส่วนตัว\n3. สแกน QR Code ชำระเงินและส่งสลิปให้แอดมินตรวจสอบ')
                 .setColor(0x00FFCC)
-                .setImage('https://i.imgur.com/your-banner-image.png')
-                .setFooter({ text: 'ระบบร้านค้าอัจฉริยะ • By.Through5GTicket' });
+                .setImage('https://cdn.discordapp.com/attachments/1529838279917174914/1536008334656675961/5G.png?ex=6a79d6bc&is=6a78853c&hm=b75842d1cdf1d2e0231b5e4ac3fdfca391ea5499cf05c49f83de2944e0830668&')
+                .setFooter({ text: 'เปิดTicketแล้ว • By.Through5GTicket' });
 
             const row = new ActionRowBuilder().addComponents(
                 new ButtonBuilder()
@@ -120,7 +145,7 @@ client.on('interactionCreate', async interaction => {
 
             const idInput = new TextInputBuilder()
                 .setCustomId('product_id')
-                .setLabel('รหัสสินค้า (เช่น role_vip_1, role_vip_2)')
+                .setLabel('รหัสสินค้า (เช่น role1, role2)')
                 .setStyle(TextInputStyle.Short)
                 .setRequired(true);
 
