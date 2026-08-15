@@ -1,11 +1,13 @@
 {
-  "name": "discord-role-shop-bot",
+  "name": "discord-shop-bot",
   "version": "1.0.0",
+  "description": "Discord Shop Bot with TrueMoney Auto Redeem",
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
   },
   "dependencies": {
+    "axios": "^1.6.8",
     "discord.js": "^14.14.1",
     "dotenv": "^16.4.5",
     "express": "^4.19.2"
